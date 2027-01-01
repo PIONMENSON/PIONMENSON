@@ -6,10 +6,22 @@ I'm a researcher at the RX Center (RXC) of HD Korea Shipbuilding & Offshore Engi
 
 ## Selected research
 
-**[SmolVLA-Touch](https://pionmenson.github.io/#masters-research)** · Master's thesis, Sungkyunkwan University · [Slides](https://pionmenson.github.io/papers/tactile-vla-presentation.pdf?v=20261127-desktop)
+<a href="https://pionmenson.github.io/#masters-research"><img align="right" width="108" src="https://pionmenson.github.io/assets/tactile-hand.jpg" alt="Robotic hand with tactile sensors on its fingertips"></a>
 
-I developed a policy that uses fingertip and joint feedback to guide insertion. A robot running the policy inserted a triangular prism into a socket with the work area masked in the camera images.
+### SmolVLA-Touch
 
-**[NPU offloading for robot policy training](https://textbook-hub.vercel.app/npu-offload/)** · [Paper](https://textbook-hub.vercel.app/npu-offload/paper.pdf)
+Master's thesis · Sungkyunkwan University
 
-Offloading the visual encoder to an NPU reduced accelerator energy per sample. Training took longer, and the policy succeeded less often than the GPU-only baseline.
+I developed a policy that uses fingertip signals and joint history to guide insertion. With the work area masked in the camera images, the robot inserted a triangular prism into a matching socket.
+
+[Project](https://pionmenson.github.io/#masters-research) · [Slides (PDF)](https://pionmenson.github.io/papers/tactile-vla-presentation.pdf?v=20261127-desktop)
+
+<br clear="right">
+
+<a href="https://textbook-hub.vercel.app/npu-offload/"><img align="right" width="168" src="https://pionmenson.github.io/assets/npu-offloading.png" alt="Energy per training sample with and without NPU offloading"></a>
+
+### NPU offloading for robot policy training
+
+Running the frozen visual encoder on an NPU reduced accelerator energy per sample. Training took longer, and the policy succeeded less often than the GPU-only baseline.
+
+[Project](https://textbook-hub.vercel.app/npu-offload/) · [Paper (PDF)](https://textbook-hub.vercel.app/npu-offload/paper.pdf)
